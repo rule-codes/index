@@ -1,0 +1,11 @@
+description: "Index types for Swift — phantom-typed positions for type-safe collection access."
+topics:
+  - primitives
+  - index
+  - type-safety
+  - data-structures
+  - phantom-types
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
