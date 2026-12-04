@@ -13,8 +13,6 @@ let package = Package(
     ],
     products: [
         .library(name: "Index", targets: ["Index"]),
-
-        .library(name: "Index Foundation Integration", targets: ["Index Foundation Integration"]),
         .library(name: "Index Test Support", targets: ["Index Test Support"]),
     ],
     dependencies: [
@@ -35,14 +33,6 @@ let package = Package(
                 .product(name: "Tagged", package: "tagged"),
             ],
             path: "Sources/Index"
-        ),
-
-        .target(
-            name: "Index Foundation Integration",
-            dependencies: [
-                .target(name: "Index")
-            ],
-            path: "Sources/Index Foundation Integration"
         ),
         .target(
             name: "Index Test Support",
